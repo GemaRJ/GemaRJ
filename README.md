@@ -1,4 +1,4 @@
-# 🚀 ¡Bienvenid@ a mi perfil de GitHub!
+# ¡Bienvenid@ a mi perfil de GitHub!
 
 **Hola, soy Gema Rodríguez**
 
