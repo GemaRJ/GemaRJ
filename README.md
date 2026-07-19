@@ -60,21 +60,27 @@ Me gusta entender los proyectos de forma global. Mi experiencia combinando desar
 
 ## ⭐ Proyecto destacado principal
 
-# 🏦 SmartBank AI — Backend bancario con Django REST Framework
+## ⭐ Proyecto destacado principal
 
-Proyecto backend en desarrollo construido con **Python, Django y Django REST Framework**, orientado a simular una aplicación bancaria con gestión de usuarios, cuentas, movimientos, transferencias, autenticación por token y operaciones bancarias desde API.
+# 🏦 SmartBank AI — Aplicación bancaria Full-Stack con Django, Next.js e IA
 
-SmartBank AI nace como evolución de mis proyectos financieros anteriores, con el objetivo de construir una aplicación más completa, profesional y escalable, aplicando lógica real de backend, seguridad, control de permisos, relaciones entre modelos y trazabilidad de operaciones.
+**SmartBank AI** es una aplicación bancaria Full-Stack en desarrollo, construida con **Python, Django REST Framework, Next.js, TypeScript y Tailwind CSS**.
 
-Actualmente estoy desarrollando la parte backend y, en las siguientes fases, el objetivo es construir un **frontend moderno** y añadir una capa de **inteligencia artificial** para crear un asistente financiero inteligente.
+El proyecto simula una banca digital moderna con gestión de usuarios, cuentas, movimientos, transferencias, autenticación por token, operaciones bancarias reales desde frontend, área personal editable y conversor de divisas conectado a una API externa en tiempo real.
+
+SmartBank AI nace como evolución de mis proyectos financieros anteriores, con el objetivo de construir una aplicación más completa, profesional y escalable, aplicando lógica real de backend, seguridad, control de permisos, relaciones entre modelos, trazabilidad de operaciones, consumo de APIs externas y una interfaz frontend conectada a datos reales.
 
 Este proyecto conecta directamente con mi experiencia previa en banca digital, donde he trabajado durante años en soporte técnico y funcional, resolución de incidencias, gestión de información sensible y acompañamiento a usuarios.
+
+Actualmente el proyecto se encuentra en desarrollo activo y la próxima fase será crear un **chatbot financiero interactivo**, inspirado en el chatbot que desarrollé en mi TFG PlayGo, para evolucionarlo después hacia un **asistente inteligente propio** capaz de analizar saldos, ingresos, gastos y hábitos de consumo del usuario.
 
 ---
 
 ## Estado actual de SmartBank AI
 
-Actualmente el backend ya cuenta con:
+Actualmente el proyecto ya cuenta con:
+
+### Backend
 
 - Proyecto Django configurado.
 - Estructura modular por aplicaciones.
@@ -89,6 +95,7 @@ Actualmente el backend ya cuenta con:
 - Registro de clientes desde API.
 - Creación automática de cuenta corriente inicial al registrar un cliente.
 - Consulta del usuario autenticado.
+- Edición de datos personales mediante `PATCH`.
 - Operaciones bancarias desde API:
   - Ingreso.
   - Gasto.
@@ -97,6 +104,36 @@ Actualmente el backend ya cuenta con:
 - Creación automática de movimientos asociados.
 - Validaciones de saldo, cuenta activa y permisos.
 - Uso de transacciones con `transaction.atomic` para operaciones críticas.
+- Documentación de API con Swagger/OpenAPI.
+
+### Frontend
+
+- Frontend desarrollado con Next.js, TypeScript y Tailwind CSS.
+- Pantalla de acceso conectada con el backend.
+- Pantalla de registro conectada con el backend.
+- Panel financiero visual e interactivo.
+- Navegación por secciones:
+  - Resumen.
+  - Movimientos.
+  - Operaciones.
+  - Cambio Divisa.
+  - Menú.
+- Selección de cuentas.
+- Historial de movimientos filtrado por cuenta.
+- Operaciones reales desde frontend:
+  - Ingresos.
+  - Gastos.
+  - Transferencias.
+- Transferencias con selección de cuenta destino mediante desplegable.
+- Área personal editable.
+- Menú de contratación visual:
+  - Préstamo online.
+  - Tarjetas.
+  - Cuenta adicional.
+  - Cuenta de ahorro.
+  - Cuenta menor de edad.
+- Conversor de divisas conectado a una API externa en tiempo real.
+- Servicio centralizado de rutas API en `src/servicios/api.ts`.
 
 ---
 
@@ -105,12 +142,16 @@ Actualmente el backend ya cuenta con:
 - Registro de usuarios con DNI y contraseña.
 - Login y logout mediante token.
 - Consulta del usuario autenticado.
+- Actualización de datos personales desde el área privada.
 - Gestión de cuentas bancarias.
 - Gestión de movimientos.
 - Gestión de transferencias.
 - Restricción de datos según el usuario conectado.
 - Operaciones bancarias protegidas.
+- Panel financiero conectado a datos reales.
+- Conversor de divisas con API externa.
 - Panel de administración para supervisar usuarios, cuentas, movimientos, transferencias y tokens.
+- Preparación para chatbot financiero inteligente.
 
 ---
 
@@ -121,76 +162,6 @@ Actualmente el backend ya cuenta con:
 /api/cuentas/
 /api/movimientos/
 /api/transferencias/
-```
-
-## Endpoints de autenticación
-
-```text
-/api/auth/registro/
-/api/auth/login/
-/api/auth/logout/
-/api/auth/me/
-```
-
-## Endpoints de operaciones bancarias
-
-```text
-/api/operaciones/ingreso/
-/api/operaciones/gasto/
-/api/operaciones/transferencia/
-```
-
----
-
-## Tecnologías utilizadas en SmartBank AI
-
-- Python
-- Django
-- Django REST Framework
-- Django Filter
-- Token Authentication
-- SQLite en desarrollo
-- CORS Headers
-- Git / GitHub
-- Visual Studio Code
-
----
-
-## Próximos pasos de SmartBank AI
-
-El objetivo es seguir ampliando SmartBank AI hasta convertirlo en una aplicación bancaria completa con frontend, dashboard financiero e inteligencia artificial aplicada.
-
-Próximas mejoras previstas:
-
-- Crear frontend con React o Next.js.
-- Diseñar un dashboard visual para clientes.
-- Añadir historial avanzado de operaciones.
-- Añadir paginación.
-- Añadir tests unitarios.
-- Documentar la API con Swagger/OpenAPI.
-- Preparar integración con inteligencia artificial.
-- Crear un asistente financiero inteligente.
-- Analizar ingresos, gastos y hábitos de consumo.
-- Generar recomendaciones financieras personalizadas.
-- Conectar el proyecto con un dashboard complementario en Power BI.
-- Evolucionar el proyecto hacia una solución Full-Stack completa.
-
----
-
-## Objetivo profesional de SmartBank AI
-
-SmartBank AI está pensado para demostrar conocimientos prácticos de backend y desarrollo Full-Stack en un contexto cercano al sector bancario, aprovechando mi experiencia profesional previa en soporte técnico y funcional dentro de banca digital.
-
-El proyecto muestra mi capacidad para diseñar una arquitectura backend, trabajar con modelos relacionados, proteger endpoints, aplicar permisos, validar operaciones, mantener trazabilidad de datos y construir una API preparada para ser consumida por un futuro frontend.
-
-📂 **Repositorio principal del portfolio**  
-https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack
-
-📁 **Proyecto SmartBank AI**  
-`Portafolio-Proyectos-Fullstack / smartbank-ai`
-
-📄 **README técnico del proyecto**  
-`smartbank-ai/README.md`
 
 ---
 
