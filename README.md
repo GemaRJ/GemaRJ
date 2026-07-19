@@ -60,8 +60,6 @@ Me gusta entender los proyectos de forma global. Mi experiencia combinando desar
 
 ## ⭐ Proyecto destacado principal
 
-## ⭐ Proyecto destacado principal
-
 # 🏦 SmartBank AI — Aplicación bancaria Full-Stack con Django, Next.js e IA
 
 **SmartBank AI** es una aplicación bancaria Full-Stack en desarrollo, construida con **Python, Django REST Framework, Next.js, TypeScript y Tailwind CSS**.
