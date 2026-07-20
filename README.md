@@ -64,13 +64,15 @@ Me gusta entender los proyectos de forma global. Mi experiencia combinando desar
 
 **SmartBank AI** es una aplicación bancaria Full-Stack en desarrollo, construida con **Python, Django REST Framework, Next.js, TypeScript y Tailwind CSS**.
 
-El proyecto simula una banca digital moderna con gestión de usuarios, cuentas, movimientos, transferencias, autenticación por token, operaciones bancarias reales desde frontend, área personal editable y conversor de divisas conectado a una API externa en tiempo real.
+El proyecto simula una banca digital moderna con gestión de usuarios, cuentas, movimientos, transferencias, autenticación por token, operaciones bancarias reales desde frontend, área personal editable, conversor de divisas conectado a una API externa en tiempo real, contratación de productos bancarios y chatbot financiero conectado al backend.
 
 SmartBank AI nace como evolución de mis proyectos financieros anteriores, con el objetivo de construir una aplicación más completa, profesional y escalable, aplicando lógica real de backend, seguridad, control de permisos, relaciones entre modelos, trazabilidad de operaciones, consumo de APIs externas y una interfaz frontend conectada a datos reales.
 
 Este proyecto conecta directamente con mi experiencia previa en banca digital, donde he trabajado durante años en soporte técnico y funcional, resolución de incidencias, gestión de información sensible y acompañamiento a usuarios.
 
-Actualmente el proyecto se encuentra en desarrollo activo y la próxima fase será crear un **chatbot financiero interactivo**, inspirado en el chatbot que desarrollé en mi TFG PlayGo, para evolucionarlo después hacia un **asistente inteligente propio** capaz de analizar saldos, ingresos, gastos y hábitos de consumo del usuario.
+Actualmente el proyecto se encuentra en desarrollo activo y ya cuenta con una base completa Full-Stack: backend en Django REST Framework, frontend en Next.js, autenticación por token, operaciones bancarias reales, solicitudes de productos bancarios y un primer chatbot financiero conectado a Django.
+
+La próxima evolución será mejorar el asistente inteligente para que pueda guiar al usuario por las diferentes secciones del panel, ejecutar consultas seleccionadas y ofrecer recomendaciones financieras más personalizadas.
 
 ---
 
@@ -85,6 +87,7 @@ Actualmente el proyecto ya cuenta con:
 - Modelo de usuario personalizado con acceso mediante DNI.
 - Panel de administración de Django.
 - Modelos de usuarios, cuentas, movimientos y transferencias.
+- Modelo de solicitudes de productos bancarios.
 - API REST con Django REST Framework.
 - Serializers, ViewSets, routers y endpoints organizados.
 - Filtros, búsquedas y ordenación.
@@ -102,6 +105,16 @@ Actualmente el proyecto ya cuenta con:
 - Creación automática de movimientos asociados.
 - Validaciones de saldo, cuenta activa y permisos.
 - Uso de transacciones con `transaction.atomic` para operaciones críticas.
+- Backend de contratación de productos bancarios:
+  - Préstamo online.
+  - Tarjeta.
+  - Cuenta adicional.
+  - Cuenta de ahorro.
+  - Cuenta menor de edad.
+- Solicitudes de productos protegidas por usuario.
+- Estado inicial automático de solicitudes como `pendiente`.
+- Validaciones específicas según el producto solicitado.
+- Endpoint propio para asistente financiero.
 - Documentación de API con Swagger/OpenAPI.
 
 ### Frontend
@@ -124,13 +137,21 @@ Actualmente el proyecto ya cuenta con:
   - Transferencias.
 - Transferencias con selección de cuenta destino mediante desplegable.
 - Área personal editable.
-- Menú de contratación visual:
+- Menú de contratación conectado al backend:
   - Préstamo online.
-  - Tarjetas.
+  - Tarjeta asociada a una cuenta.
   - Cuenta adicional.
   - Cuenta de ahorro.
   - Cuenta menor de edad.
+- Formularios dinámicos según el producto seleccionado.
+- Sección de seguimiento de solicitudes:
+  - Mis solicitudes.
+  - Estado de la solicitud.
+  - Cuenta asociada.
+  - Importe y plazo cuando corresponde.
+- Visualización de productos o solicitudes asociadas a una cuenta desde el resumen.
 - Conversor de divisas conectado a una API externa en tiempo real.
+- Chatbot financiero flotante conectado a Django.
 - Servicio centralizado de rutas API en `src/servicios/api.ts`.
 
 ---
@@ -148,8 +169,12 @@ Actualmente el proyecto ya cuenta con:
 - Operaciones bancarias protegidas.
 - Panel financiero conectado a datos reales.
 - Conversor de divisas con API externa.
-- Panel de administración para supervisar usuarios, cuentas, movimientos, transferencias y tokens.
-- Preparación para chatbot financiero inteligente.
+- Contratación de productos bancarios desde el frontend.
+- Registro de solicitudes en Django REST Framework.
+- Visualización de solicitudes del usuario autenticado.
+- Asociación de tarjetas y productos a cuentas concretas.
+- Chatbot financiero con consultas sobre saldo, ingresos, gastos y recomendaciones de ahorro.
+- Panel de administración para supervisar usuarios, cuentas, movimientos, transferencias, tokens y solicitudes de productos.
 
 ---
 
@@ -160,6 +185,57 @@ Actualmente el proyecto ya cuenta con:
 /api/cuentas/
 /api/movimientos/
 /api/transferencias/
+/api/operaciones/ingreso/
+/api/operaciones/gasto/
+/api/operaciones/transferencia/
+/api/auth/registro/
+/api/auth/login/
+/api/auth/logout/
+/api/auth/me/
+/api/asistente/consulta/
+/api/solicitudes-productos/
+/api/docs/
+```
+
+---
+
+## Tecnologías utilizadas en SmartBank AI
+
+- Python.
+- Django.
+- Django REST Framework.
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- SQLite en desarrollo.
+- Token Authentication.
+- Swagger/OpenAPI.
+- API REST.
+- Consumo de API externa para cambio de divisas.
+- Git y GitHub.
+
+---
+
+## Próximas mejoras previstas
+
+- Despliegue completo del frontend y backend.
+- Migración de base de datos de desarrollo a PostgreSQL para producción.
+- Mejora del chatbot financiero para que pueda guiar al usuario por las diferentes secciones del panel.
+- Incorporación de más consultas inteligentes sobre saldo, ingresos, gastos, movimientos y productos contratados.
+- Recomendaciones financieras más personalizadas.
+- Creación de modelos específicos para tarjetas activas, retenciones y productos aprobados.
+- Mejora de pruebas, seguridad y preparación para producción.
+
+---
+
+## Enlaces
+
+📂 **Repositorio principal del portafolio**  
+https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack
+
+📂 **Código de SmartBank AI**  
+https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack/tree/main/smartbank-ai
 
 ---
 
