@@ -60,7 +60,7 @@ Me gusta entender los proyectos de forma global. Mi experiencia combinando desar
 
 ## ⭐ Proyecto destacado principal
 
-# 🏦 SmartBank AI
+# 🏦 SmartBank 
 
 ### Aplicación bancaria Full-Stack desplegada con Django REST Framework, Next.js, PostgreSQL y asistente financiero interactivo
 
