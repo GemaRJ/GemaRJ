@@ -425,6 +425,14 @@ https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack
 
 🎖️ ***Desarrollo con IA: Programa con Agentes — BIG School***
 
+🎖️ ***N8N desde cero: automatización de flujos y agentes de IA***
+
+🎖️ ***Inteligencia de negocios con Excel Power BI - Pivot, Map, Query***
+
+
+
+
+
 Certificaciones obtenidas dentro de mi formación académica.
 
 🔗 Todas pueden consultarse en LinkedIn.
