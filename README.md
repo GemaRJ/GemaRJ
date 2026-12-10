@@ -12,21 +12,21 @@ Actualmente desarrollo proyectos web combinando frontend, backend, APIs REST, ba
 
 Aquí encontrarás proyectos académicos y personales donde aplico:
 
-* desarrollo ***frontend moderno***
-* ***backend conectado a base de datos***
-* ***APIs REST***
-* ***arquitectura cliente-servidor***
-* ***programación orientada a objetos***
-* ***lógica de negocio aplicada***
-* ***proyectos orientados a banca, datos e inteligencia artificial***
+- desarrollo ***frontend moderno***
+- ***backend conectado a base de datos***
+- ***APIs REST***
+- ***arquitectura cliente-servidor***
+- ***programación orientada a objetos***
+- ***lógica de negocio aplicada***
+- ***proyectos orientados a banca, datos e inteligencia artificial***
 
 ---
 
 ## 🎯 Objetivo
 
-Seguir desarrollándome como desarrolladora Full-Stack, aplicando los conocimientos adquiridos en Desarrollo de Aplicaciones Web (DAW) y ampliando mi formación con el Grado en Ingeniería Informática.
+Seguir desarrollándome como desarrolladora Full-Stack, aplicando los conocimientos adquiridos en Desarrollo de Aplicaciones Web (DAW) y ampliando conocimientos a través del Grado en Ingeniería Informática.
 
-Actualmente estoy enfocando mi evolución profesional hacia proyectos con **backend, APIs REST, datos, automatización e inteligencia artificial aplicada**, combinando mi experiencia previa en banca digital con el desarrollo de soluciones web completas.
+Actualmente estoy enfocando mi evolución profesional hacia proyectos con **backend, APIs REST, datos, automatización e inteligencia artificial aplicada**, combinando mi experiencia previa en banca digital con el desarrollo de soluciones web completas. Además, como no quiero desvincularme del mundo bancario, he decidido asumir un nuevo reto aprendiendo **COBOL** de forma práctica (con retos e insignias en IBM Z Xplore) para acercarme a entornos empresariales y financieros.
 
 ---
 
@@ -46,21 +46,43 @@ Me gusta entender los proyectos de forma global. Mi experiencia combinando desar
 
 ## 👩‍💻 Perfil técnico
 
-* Desarrollo de ***aplicaciones web completas (Frontend + Backend)***
-* Implementación de ***APIs REST***
-* Backend con ***Django y Django REST Framework***
-* Conexión y gestión de ***bases de datos relacionales***
-* Autenticación, permisos y protección de endpoints
-* ***Programación Orientada a Objetos***
-* Manejo de ***ficheros y control de excepciones***
-* Evolución de ***proyectos académicos hacia estructuras profesionales***
-* Desarrollo de proyectos orientados a ***banca digital, datos e inteligencia artificial aplicada***
+- Desarrollo de ***aplicaciones web completas (Frontend + Backend)***
+- Implementación de ***APIs REST***
+- Backend con ***Django y Django REST Framework***
+- Conexión y gestión de ***bases de datos relacionales***
+- Autenticación, permisos y protección de endpoints
+- ***Programación Orientada a Objetos***
+- Manejo de ***ficheros y control de excepciones***
+- Evolución de ***proyectos académicos hacia estructuras profesionales***
+- Desarrollo de proyectos orientados a ***banca digital, datos e inteligencia artificial aplicada***
+- Aprendizaje práctico de ***COBOL*** (retos e insignias en IBM Z Xplore) enfocado a entornos empresariales y bancarios
 
 ---
 
 ## ⭐ Proyecto destacado principal
 
-# 🏦 SmartBank 
+# 🧠 Organizador Universitario con IA
+
+### Aplicación web de organización académica y análisis de apuntes con inteligencia artificial (API de Gemini)
+
+Aplicación web diseñada para centralizar la planificación universitaria y analizar apuntes, transcripciones o imágenes de clase mediante **IA (API de Gemini)**.
+
+Entre sus funcionalidades principales incluye:
+
+- Gestión de asignaturas por cuatrimestre y registro de entregas, prácticas y exámenes con notas o requisitos.
+- Cronograma de fechas registradas y calendario mensual editable con código de colores por asignatura.
+- Carga y análisis con IA de apuntes, transcripciones (`.txt`, `.vtt`, `.md`) o imágenes para generar resúmenes, conceptos clave, preguntas de prueba y fechas para el calendario.
+- Asistente de estudio interactivo con contexto filtrable por asignatura o resúmenes guardados.
+- Sistema de acceso con inicio de sesión/registro, modo invitado (*demo*), persistencia local en navegador (`localStorage`) y aviso de protección de datos y uso de IA.
+
+### 🔗 Enlaces
+
+📂 **Repositorio**  
+https://github.com/GemaRJ/Universidad_organizador
+
+---
+
+## 🏦 SmartBank 
 
 ### Aplicación bancaria Full-Stack desplegada con Django REST Framework, Next.js, PostgreSQL y asistente financiero interactivo
 
@@ -357,6 +379,8 @@ Backend: Python, PHP.
 
 Conocimientos adicionales: Java, C#.
 
+En aprendizaje: COBOL (retos e insignias prácticas en IBM Z Xplore).
+
 ***🚀 Frameworks y Entornos***
 
 Frontend: React, Angular, Vue, Next.js.
@@ -411,6 +435,9 @@ https://github.com/GemaRJ/Python
 🔹 Portafolio Full-Stack  
 https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack
 
+🔹 Organizador Universitario con IA  
+https://github.com/GemaRJ/Universidad_organizador
+
 ---
 
 ## 📜 Certificaciones académicas
@@ -428,10 +455,6 @@ https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack
 🎖️ ***N8N desde cero: automatización de flujos y agentes de IA***
 
 🎖️ ***Inteligencia de negocios con Excel Power BI - Pivot, Map, Query***
-
-
-
-
 
 Certificaciones obtenidas dentro de mi formación académica.
 
@@ -453,4 +476,7 @@ https://github.com/GemaRJ
 
 ✨ Este perfil refleja mi evolución técnica, **mi experiencia profesional en entornos críticos y mi transición hacia un perfil Full Stack Junior con visión práctica, funcional y orientada a negocio**.
 
-Actualmente sigo construyendo proyectos propios para reforzar mi perfil técnico, especialmente en **backend, APIs REST, datos e inteligencia artificial aplicada**.
+Actualmente sigo construyendo proyectos propios para reforzar mi perfil técnico, especialmente en **backend, APIs REST, datos e inteligencia artificial aplicada**, mientras avanzo en **COBOL** para seguir vinculada a entornos empresariales y bancarios.
+```[cite: 1, 2, 3, 4, 5]
+
+¿Te convence así cómo queda el orden y el tono del objetivo?
