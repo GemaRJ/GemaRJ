@@ -26,7 +26,7 @@ Aquí encontrarás proyectos académicos y personales donde aplico:
 
 Seguir desarrollándome como desarrolladora Full-Stack, aplicando los conocimientos adquiridos en Desarrollo de Aplicaciones Web (DAW) y ampliando conocimientos a través del Grado en Ingeniería Informática.
 
-Actualmente estoy enfocando mi evolución profesional hacia proyectos con **backend, APIs REST, datos, automatización e inteligencia artificial aplicada**, combinando mi experiencia previa en banca digital con el desarrollo de soluciones web completas. Además, como no quiero desvincularme del mundo bancario, he decidido asumir un nuevo reto aprendiendo **COBOL** de forma práctica (con proyectos y retos e insignias en IBM Z Xplore) para acercarme a entornos empresariales y financieros.
+Actualmente estoy enfocando mi evolución profesional hacia proyectos con **backend, APIs REST, datos, automatización e inteligencia artificial aplicada**, combinando mi experiencia previa en banca digital con el desarrollo de soluciones web completas. Además, como no quiero desvincularme del mundo bancario, he decidido asumir un nuevo reto aprendiendo **COBOL** de forma práctica (con proyectos) para acercarme a entornos empresariales y financieros.
 
 ---
 
