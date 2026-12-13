@@ -1,7 +1,6 @@
 # ¡Bienvenid@ a mi perfil de GitHub! 👋
 
 ## Hola, soy Gema Rodríguez
-**Desarrolladora Software Junior · COBOL · Java · Full Stack · IA**
 
 Finalicé el Grado Superior en **Desarrollo de Aplicaciones Web (DAW)** con una nota media de **9,6** y actualmente continúo mi formación cursando el **Grado en Ingeniería Informática**.
 
