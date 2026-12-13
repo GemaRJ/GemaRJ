@@ -2,14 +2,11 @@
 
 ## Hola, soy Gema Rodríguez
 
-
-Finalicé el Grado Superior en **Desarrollo de Aplicaciones Web (DAW)** (nota media: 9,6) y actualmente continúo mi formación cursando el **Grado en Ingeniería Informática** para seguir ampliando mi base técnica.
+Finalicé el Grado Superior en **Desarrollo de Aplicaciones Web (DAW)** (nota media: 9,6) y actualmente continúo mi formación cursando el **Grado en Ingeniería Informática** para seguir ampliando mi base técnica. Como no quiero desligarme del mundo bancario, busco evolucionar hacia el área de desarrollo de software dentro del sector financiero y tecnológico, donde seguir creciendo y aportando desde el primer día.
 
 Cuento con **18 años de experiencia en banca**. En mi etapa más reciente asumo funciones de referencia y apoyo al equipo desde el departamento de calidad, encargándome de formar a nuevas incorporaciones y actualizar protocolos operativos.
 
-Trabajo con rigor, facilidad para aprender rápido y costumbre de coordinarme con distintos equipos, trasladando el conocimiento real de la operativa bancaria al desarrollo técnico. En este perfil reúno mis proyectos en **COBOL, Java, desarrollo Full Stack e inteligencia artificial**.
-
-Actualmente desarrollo aplicaciones combinando **backend, frontend, APIs REST, bases de datos e inteligencia artificial**, junto a proyectos prácticos en **COBOL y Java** orientados a procesos financieros.
+Trabajo con rigor, facilidad para aprender rápido y costumbre de coordinarme con distintos equipos, trasladando el conocimiento real de la operativa bancaria al desarrollo técnico. En este perfil reúno mis proyectos más recientes en **COBOL, Java, desarrollo Full Stack e inteligencia artificial**, con los que doy continuidad a esa trayectoria forjada durante tantos años.
 
 ---
 
