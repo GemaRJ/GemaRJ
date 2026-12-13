@@ -24,13 +24,13 @@ Estoy enfocando mi evolución hacia proyectos de **backend, APIs REST, datos, au
 ## ⭐ Proyectos destacados
 
 ### 🏦 Integración Java y COBOL: cálculo de órdenes de fondos de inversión
-He desarrollado una aplicación batch que integra **Java** con un programa **COBOL (GnuCOBOL)** para procesar órdenes de compra y venta de fondos de inversión mediante intercambio de ficheros delimitados por punto y coma (`;`).
+He desarrollado una aplicación batch que integra Java con un programa COBOL (GnuCOBOL) para procesar órdenes de compra y venta de fondos de inversión mediante intercambio de ficheros delimitados por punto y coma (`;`).
 
-* **Arquitectura e integración:** Ejecución del binario COBOL desde Java mediante `ProcessBuilder` y gestión automatizada de ficheros de entrada y salida.
-* **Lógica financiera en COBOL:** Validación de operaciones y campos numéricos, aritmética decimal con redondeo (`COMPUTE ... ROUNDED`) y normalización de registros.
-* **Trazabilidad sin detener el lote:** Control de datos erróneos registro a registro, reflejando el estado en salida (`OK;CALCULADO` o `ERROR;DATOS_INVALIDOS`).
+* **Arquitectura e integración:** ejecución del binario COBOL desde Java mediante `ProcessBuilder` y gestión automatizada de ficheros de entrada y salida.
+* **Lógica financiera en COBOL:** validación de operaciones y campos numéricos, aritmética decimal con redondeo (`COMPUTE ... ROUNDED`) y normalización de registros.
+* **Trazabilidad sin detener el lote:** control de datos erróneos registro a registro, reflejando el estado en salida (`OK;CALCULADO` o `ERROR;DATOS_INVALIDOS`).
 
-🔗 **Repositorio:** [Proyectos-Cobol-Java](https://github.com/GemaRJ/Proyectos-Cobol-Java)
+🔗 Repositorios: [GemaRJ/Cobol](https://github.com/GemaRJ/Cobol) · [GemaRJ/Proyectos-Cobol-Java](https://github.com/GemaRJ/Proyectos-Cobol-Java)
 
 ---
 
