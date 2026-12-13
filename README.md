@@ -88,7 +88,7 @@ Construí esta aplicación web de gestión financiera personal con **React, Type
 
 ## 🛠️ Mi pila tecnológica
 
-* **Backend y Mainframe:** COBOL (GnuCOBOL, retos en IBM Z Xplore), Java, Python, Django, Django REST Framework, PHP, C#, Node.js, Express.
+* **Backend y Mainframe:** COBOL (GnuCOBOL), Java, Python, Django, Django REST Framework, PHP, C#, Node.js, Express.
 * **IA y Automatización:** API de Gemini, agentes de IA, n8n.
 * **Frontend y Estilos:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Angular, Vue, Tailwind CSS, Bootstrap.
 * **Bases de datos y Analítica:** MySQL, PostgreSQL (Neon), SQLite, Supabase, Power BI, Looker Studio, phpMyAdmin, DBeaver.
