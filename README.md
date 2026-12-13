@@ -1,482 +1,131 @@
-# ¡Bienvenid@ a mi perfil de GitHub!
+# ¡Bienvenid@ a mi perfil de GitHub! 👋
 
-**Hola, soy Gema Rodríguez**
+## Hola, soy Gema Rodríguez
+**Desarrolladora Software Junior · COBOL · Java · Full Stack · IA**
 
-**Desarrolladora Full Stack Junior**
+Finalicé el Grado Superior en **Desarrollo de Aplicaciones Web (DAW)** con una nota media de **9,6** y actualmente continúo mi formación cursando el **Grado en Ingeniería Informática**.
 
-He finalizado el Grado Superior de Desarrollo de Aplicaciones Web y actualmente continúo mi formación en el Grado en Ingeniería Informática, orientando mi perfil profesional hacia el desarrollo Full Stack Junior.
+Cuento con **18 años de trayectoria en el entorno bancario**, donde trabajo en soporte técnico y funcional de banca digital, resolución de incidencias, gestión responsable de información sensible y, en mi etapa más reciente, en el departamento de calidad formando a nuevas incorporaciones y actualizando protocolos operativos. Esta experiencia me aporta una visión práctica, analítica y orientada a negocio.
 
-Vengo de una trayectoria de 18 años en el entorno bancario, donde he trabajado en soporte técnico y funcional, resolución de incidencias, gestión responsable de información sensible y apoyo al equipo. Esta experiencia me aporta una visión práctica, analítica y orientada a soluciones.
-
-Actualmente desarrollo proyectos web combinando frontend, backend, APIs REST, bases de datos y e-commerce, con foco en crear soluciones funcionales, responsive y orientadas a usuario.
-
-Aquí encontrarás proyectos académicos y personales donde aplico:
-
-- desarrollo ***frontend moderno***
-- ***backend conectado a base de datos***
-- ***APIs REST***
-- ***arquitectura cliente-servidor***
-- ***programación orientada a objetos***
-- ***lógica de negocio aplicada***
-- ***proyectos orientados a banca, datos e inteligencia artificial***
+Actualmente desarrollo aplicaciones combinando **backend, frontend, APIs REST, bases de datos e inteligencia artificial**, junto a proyectos prácticos en **COBOL y Java** orientados a procesos financieros.
 
 ---
 
-## 🎯 Objetivo
+## 🎯 Objetivo y enfoque
 
-Seguir desarrollándome como desarrolladora Full-Stack, aplicando los conocimientos adquiridos en Desarrollo de Aplicaciones Web (DAW) y ampliando conocimientos a través del Grado en Ingeniería Informática.
+Mi objetivo es seguir creciendo como desarrolladora de software dentro del sector financiero y tecnológico, aplicando mi base en **Desarrollo de Aplicaciones Web (DAW)** y ampliando mis conocimientos técnicos a través del **Grado en Ingeniería Informática**.
 
-Actualmente estoy enfocando mi evolución profesional hacia proyectos con **backend, APIs REST, datos, automatización e inteligencia artificial aplicada**, combinando mi experiencia previa en banca digital con el desarrollo de soluciones web completas. Además, como no quiero desvincularme del mundo bancario, he decidido asumir un nuevo reto aprendiendo **COBOL** de forma práctica (con proyectos) para acercarme a entornos empresariales y financieros.
+Estoy enfocando mi evolución hacia proyectos de **backend, APIs REST, datos, automatización e inteligencia artificial aplicada**. Además, como no quiero desvincularme del sector bancario, decidí asumir el reto de trabajar con **COBOL y Java** de forma práctica mediante proyectos reales que conectan la lógica operativa financiera con el desarrollo de software.
 
----
-
-## 💡 Mi filosofía
-
-A problemas, soluciones. Cada proyecto nace como una oportunidad para aprender, aplicar conocimientos y construir soluciones útiles, eficientes y escalables.
-
-Creo en la mejora continua, el aprendizaje constante y el desarrollo práctico como motor de crecimiento profesional.
+* **A problemas, soluciones:** Cada proyecto nace como una oportunidad para aprender, aplicar buenas prácticas y construir herramientas útiles, claras y mantenibles.
+* **Visión 360º:** Combinar desarrollo técnico, soporte funcional y conocimiento real de la operativa bancaria me permite entender tanto el flujo de datos como las necesidades reales del usuario y del negocio.
 
 ---
 
-## 🧭 Mi enfoque
+## ⭐ Proyectos destacados
 
-Me gusta entender los proyectos de forma global. Mi experiencia combinando desarrollo web, soporte funcional, trabajo en equipo y conocimiento de negocio me permite aportar una visión 360º, conectando la parte técnica con el flujo de datos, la experiencia de usuario y las necesidades reales del producto o negocio.
+### 🏦 Integración Java y COBOL: cálculo de órdenes de fondos de inversión
+He desarrollado una aplicación batch que integra **Java** con un programa **COBOL (GnuCOBOL)** para procesar órdenes de compra y venta de fondos de inversión mediante intercambio de ficheros delimitados por punto y coma (`;`).
 
----
+* **Arquitectura e integración:** Ejecución del binario COBOL desde Java mediante `ProcessBuilder` y gestión automatizada de ficheros de entrada y salida.
+* **Lógica financiera en COBOL:** Validación de operaciones y campos numéricos, aritmética decimal con redondeo (`COMPUTE ... ROUNDED`) y normalización de registros.
+* **Trazabilidad sin detener el lote:** Control de datos erróneos registro a registro, reflejando el estado en salida (`OK;CALCULADO` o `ERROR;DATOS_INVALIDOS`).
 
-## 👩‍💻 Perfil técnico
-
-- Desarrollo de ***aplicaciones web completas (Frontend + Backend)***
-- Implementación de ***APIs REST***
-- Backend con ***Django y Django REST Framework***
-- Conexión y gestión de ***bases de datos relacionales***
-- Autenticación, permisos y protección de endpoints
-- ***Programación Orientada a Objetos***
-- Manejo de ***ficheros y control de excepciones***
-- Evolución de ***proyectos académicos hacia estructuras profesionales***
-- Desarrollo de proyectos orientados a ***banca digital, datos e inteligencia artificial aplicada***
-- Aprendizaje práctico de ***COBOL*** (retos e insignias en IBM Z Xplore) enfocado a entornos empresariales y bancarios
+🔗 **Repositorio:** [Proyectos-Cobol-Java](https://github.com/GemaRJ/Proyectos-Cobol-Java)
 
 ---
 
-## ⭐ Proyecto destacado principal
+### 🧠 Organizador Universitario con IA
+He creado una aplicación web diseñada para centralizar la planificación académica y analizar apuntes, transcripciones o imágenes de clase mediante la **API de Gemini**.
 
-# 🧠 Organizador Universitario con IA
+* **Planificación académica:** Gestión de asignaturas por cuatrimestre, registro de entregas y prácticas con requisitos, cronograma y calendario mensual editable con código de colores.
+* **Análisis con IA:** Procesamiento de apuntes, transcripciones (`.txt`, `.vtt`, `.md`) e imágenes para generar resúmenes, conceptos clave, preguntas tipo test y fechas de entrega.
+* **Asistente y acceso:** Chat de estudio filtrable por asignatura o resúmenes guardados, sistema de inicio de sesión/registro, modo invitado (*demo*) y persistencia local (`localStorage`).
 
-### Aplicación web de organización académica y análisis de apuntes con inteligencia artificial (API de Gemini)
-
-Aplicación web diseñada para centralizar la planificación universitaria y analizar apuntes, transcripciones o imágenes de clase mediante **IA (API de Gemini)**.
-
-Entre sus funcionalidades principales incluye:
-
-- Gestión de asignaturas por cuatrimestre y registro de entregas, prácticas y exámenes con notas o requisitos.
-- Cronograma de fechas registradas y calendario mensual editable con código de colores por asignatura.
-- Carga y análisis con IA de apuntes, transcripciones (`.txt`, `.vtt`, `.md`) o imágenes para generar resúmenes, conceptos clave, preguntas de prueba y fechas para el calendario.
-- Asistente de estudio interactivo con contexto filtrable por asignatura o resúmenes guardados.
-- Sistema de acceso con inicio de sesión/registro, modo invitado (*demo*), persistencia local en navegador (`localStorage`) y aviso de protección de datos y uso de IA.
-
-### 🔗 Enlaces
-
-📂 **Repositorio**  
-https://github.com/GemaRJ/Universidad_organizador
+🔗 **Repositorio:** [Universidad_organizador](https://github.com/GemaRJ/Universidad_organizador)
 
 ---
 
-## 🏦 SmartBank 
+### 💳 SmartBank AI
+He desarrollado una aplicación bancaria Full Stack con **Python, Django REST Framework, Next.js, TypeScript, Tailwind CSS y PostgreSQL** que simula una banca digital moderna con autenticación por DNI, operativa de cuentas, conversor de divisas y un asistente financiero conectado a los datos del usuario.
 
-### Aplicación bancaria Full-Stack desplegada con Django REST Framework, Next.js, PostgreSQL y asistente financiero interactivo
+* **Funcionalidades:** Registro y login con autenticación por token, cuentas y movimientos, transferencias, contratación de productos bancarios, conversor de divisas con API externa y chatbot financiero interactivo sobre saldo, gastos y ahorro.
+* **Despliegue:** Frontend en **Vercel**, backend en **Render** y base de datos **PostgreSQL** en **Neon**.
+* **Fase en evolución:** Explotación y análisis de datos financieros mediante **SQL** y **Power BI** (indicadores de ahorro, evolución de ingresos/gastos y categorías de consumo).
 
-**SmartBank AI** es una aplicación de banca digital Full-Stack desarrollada con **Python, Django REST Framework, Next.js, TypeScript y Tailwind CSS**.
-
-Simula una banca online moderna con autenticación por DNI, cuentas, movimientos, transferencias, operaciones bancarias, contratación de productos, conversor de divisas y un asistente financiero conectado a los datos del usuario.
-
-El proyecto está desplegado con:
-
-- **Frontend:** Vercel
-- **Backend:** Render
-- **Base de datos:** PostgreSQL en Neon
-- **API REST:** Django REST Framework
-- **Autenticación:** Token Authentication
-
-Entre sus principales funcionalidades incluye:
-
-- Registro y login de clientes.
-- Gestión de cuentas y movimientos.
-- Ingresos, gastos y transferencias.
-- Área personal editable.
-- Solicitud y seguimiento de productos bancarios.
-- Conversor de divisas mediante API externa.
-- Chatbot financiero interactivo con consultas sobre saldo, ingresos, gastos, categorías y ahorro.
-- Generación automatizada de datos bancarios ficticios.
-
-### 🚀 Demo
-
-https://smartbank-ai-frontend.vercel.app/
-
-> Proyecto académico y demostrativo. Para probarlo deben utilizarse únicamente datos ficticios.
-
-### 🛠️ Tecnologías
-
-Python · Django · Django REST Framework · Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Neon · Render · Vercel · Swagger/OpenAPI · Git/GitHub
-
-### 📊 Fase final en desarrollo
-
-La fase final del proyecto estará orientada a la **explotación y análisis de los datos generados por SmartBank AI mediante SQL y Power BI**, trabajando indicadores financieros, evolución de ingresos y gastos, ahorro, categorías de consumo y dashboards interactivos.
-
-### 🔗 Enlaces
-
-📂 **Repositorio principal del portafolio**  
-https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack
-
-📂 **Código de SmartBank AI**  
-https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack/tree/main/smartbank-ai
-
-🌐 **Demo desplegada**  
-https://smartbank-ai-frontend.vercel.app/
+🌐 **Demo desplegada:** [smartbank-ai-frontend.vercel.app](https://smartbank-ai-frontend.vercel.app/) *(Proyecto demostrativo: utilizar únicamente datos ficticios)*  
+📂 **Código de SmartBank AI:** [Ver carpeta en GitHub](https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack/tree/main/smartbank-ai)  
+📂 **Repositorio del portafolio Full Stack:** [Portafolio-Proyectos-Fullstack](https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack)
 
 ---
 
-## 🏦 Proyecto financiero destacado anterior
+### 📊 Gestor personal y financiero 360°
+Construí esta aplicación web de gestión financiera personal con **React, TypeScript, CSS/Bootstrap, Supabase y SweetAlert2**, trasladando lógica contable y bancaria real a una interfaz moderna.
 
-### 360° Personal & Financial Manager
+* **Funcionalidades:** Gestión de cuentas bancarias, control de ingresos y gastos, transferencias entre cuentas, retenciones de tarjeta pendientes, convertidor multidivisa (`EUR / USD / GBP`) con API REST y precisión financiera a dos decimales.
 
-Aplicación web de **gestión financiera personal con lógica bancaria real**.
+🌐 **Demo en vivo:** [react-eta-red.vercel.app](https://react-eta-red.vercel.app/)  
+📂 **Repositorio:** [Ver código en GitHub](https://github.com/GemaRJ/React/tree/main/banco)
 
-🌐 **Demo en vivo**  
-https://react-eta-red.vercel.app/
-
-### 🔐 Credenciales de prueba
-
-| Campo | Valor |
-|------|------|
-| DNI | 12345678X |
-| Contraseña | 1234 |
-
-## 📸 Galería del Proyecto
-
-**[Ver fotos del sistema](https://github.com/GemaRJ/React/tree/main/Im%C3%A1genes%20Demo%20Banco)**
-
---- 
-
-📂 **Repositorio**  
-https://github.com/GemaRJ/React/tree/main/banco
-
-### Tecnologías
-
-React + TypeScript  
-Bootstrap  
-Supabase  
-SweetAlert2  
-Deploy en Vercel  
-
-### Funcionalidades
-
-- gestión de cuentas bancarias  
-- control de ingresos y gastos  
-- transferencias entre cuentas  
-- retenciones de tarjeta pendientes  
-- conversor multidivisa **EUR / USD / GBP con API REST**  
-- precisión financiera a **dos decimales**
-
-Este proyecto aplica **lógica contable real trasladada a una aplicación web moderna**.
+| Campo | Credenciales de prueba |
+| :--- | :--- |
+| **DNI** | `12345678X` |
+| **Contraseña** | `1234` |
 
 ---
 
-## 💼 Portafolio Full-Stack
+## 🌟 Otros proyectos aplicados
 
-⭐ **Repositorio principal**
-
-https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack
-
-Repositorio dedicado a proyectos con **arquitectura profesional simulando entornos reales de desarrollo**.
-
-Incluye aplicaciones desarrolladas con:
-
-- Python + Django
-- Django REST Framework
-- Angular + TypeScript
-- React + TypeScript
-- Next.js
-- PHP + MySQL
-- Node.js + Express
-- Supabase
-- Autenticación
-- APIs REST
-- CRUD completos
-- Separación **Frontend / Backend**
-- Estructura basada en **Modelo – Vista – Controlador (MVC)**
-
-Este repositorio representa mi evolución hacia un **perfil Junior Full-Stack con enfoque profesional**, incorporando proyectos cada vez más completos, con lógica de negocio, bases de datos, APIs, autenticación y futura integración con inteligencia artificial.
+* **💼 Portafolio de Arquitectura Full-Stack** ([Repositorio](https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack)): Reúno proyectos con arquitectura profesional (MVC, separación Frontend/Backend, APIs REST, CRUD completos y autenticación) en Django, Angular, React, Next.js, PHP y Node.js.
+* **🏠 Sistema de Gestión Inmobiliaria (MVC)**: Plataforma que desarrollé en **PHP y MySQL** bajo el patrón Modelo-Vista-Controlador con gestión de propiedades y control de permisos por roles (*Administrador: `ADMIN@GEMA.COM` / Vendedor: `ENZO@ENZO.COM` / Comprador: `CARLOS@CARLOS.COM` — Contraseña: `1234`*).
+* **🛍️ Tienda Angular – E-commerce SPA** ([Demo](https://angular-one-tau-51.vercel.app/productos) · [Repositorio](https://github.com/GemaRJ/Angular/tree/main/tienda)): Aplicación SPA que construí en **Angular y TypeScript** con catálogo dinámico desde API externa, filtros en tiempo real, carrito con estado compartido y persistencia en `localStorage`.
+* **💎 Tienda de Joyas (UX/UI)**: Propuesta de comercio electrónico de alta gama que diseñé poniendo foco en arquitectura de la información, experiencia de usuario y diseño responsive.
+* **☕ Sistema Cafetería e Inventario (Python)** ([Repositorio](https://github.com/GemaRJ/Python/tree/main/PROYECTOS%20PERSONALES/Cafeter%C3%ADa)): Gestión de productos que implementé aplicando Programación Orientada a Objetos y persistencia en ficheros.
+* **🎲 Biblioteca, Bingo y Carrera de Coches (Java)** ([Repositorio](https://github.com/GemaRJ/JAVA/tree/main/Proyecto%20Personales)): Ejercicios prácticos donde apliqué POO, manejo de *arrays* y colecciones y gestión de ficheros.
+* **🧮 Gestor de Tareas y Proyectos (C# / .NET)** ([Repositorio](https://github.com/GemaRJ/Fundamentos-de-Programacion-Csharp/tree/main/Proyectos%20Personales/Gestor%20de%20Tareas)): Aplicación de consola estructurada bajo principios de POO.
+* **🛒 Tienda Online con Carrito y Mini Juegos (JavaScript)** ([Tienda](https://github.com/GemaRJ/JavaScript/tree/main/PROYECTOS%20PERSONALES/Tienda_productos_carrito) · [Minijuegos](https://github.com/GemaRJ/JavaScript/tree/main/PROYECTOS%20PERSONALES/Minijuegos)): Proyectos con manipulación dinámica del DOM, consumo de APIs y lógica de estado en cliente.
 
 ---
 
-## 🌟 Proyectos aplicados
+## 🛠️ Mi pila tecnológica
 
-# 🏠 Sistema de Gestión Inmobiliaria (MVC)
-
-Este proyecto es una plataforma de gestión inmobiliaria desarrollada en **PHP y MySQL**, estructurada bajo el patrón **Modelo-Vista-Controlador (MVC)**. Permite la administración integral de propiedades y usuarios mediante un sistema de permisos basado en roles.
-
----
-
-## 📸 Galería del Proyecto
-
-**[Ver fotos del sistema](https://github.com/GemaRJ/PHP/tree/main/PROYECTOS%20PERSONALES/Im%C3%A1genes%20Demo%20Inmobiliria)**
+* **Backend y Mainframe:** COBOL (GnuCOBOL, retos en IBM Z Xplore), Java, Python, Django, Django REST Framework, PHP, C#, Node.js, Express.
+* **IA y Automatización:** API de Gemini, agentes de IA, n8n.
+* **Frontend y Estilos:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Angular, Vue, Tailwind CSS, Bootstrap.
+* **Bases de datos y Analítica:** MySQL, PostgreSQL (Neon), SQLite, Supabase, Power BI, Looker Studio, phpMyAdmin, DBeaver.
+* **Arquitectura y Herramientas:** APIs REST, MVC, Autenticación y permisos (Token/JWT), Git, GitHub, Vercel, Render, Swagger/OpenAPI.
+* **CMS y E-commerce:** Shopify, Liquid, WordPress, WooCommerce.
 
 ---
 
-## 🔐 Credenciales de Acceso (Demo)
+## 📂 Mis repositorios por tecnología
 
-Para probar las diferentes funcionalidades y la gestión de permisos según el rol, puedes utilizar los siguientes usuarios:
-
-| Perfil | Email | Contraseña | Rol |
-| :--- | :--- | :--- | :--- |
-| **GEMA** | ADMIN@GEMA.COM | 1234 | Administrador |
-| **ENZO** | ENZO@ENZO.COM | 1234  | Vendedor |
-| **CARLOS** | CARLOS@CARLOS.COM | 1234  | Comprador |
-
----
-
-# 💎 Tienda de Joyas - Luxury E-commerce Design
-
-Este proyecto es una propuesta de diseño para una tienda de joyería de alta gama, centrada en ofrecer una experiencia de usuario (UX) elegante y una interfaz (UI) visualmente impactante. Se ha puesto especial énfasis en la arquitectura de la información y en la adaptabilidad del catálogo.
+* 🔹 [Proyectos COBOL y Java](https://github.com/GemaRJ/Proyectos-Cobol-Java)
+* 🔹 [Organizador Universitario con IA](https://github.com/GemaRJ/Universidad_organizador)
+* 🔹 [Portafolio Full-Stack (SmartBank AI)](https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack)
+* 🔹 [Despliegues Vercel](https://github.com/GemaRJ/Despliegues-VERCEL)
+* 🔹 [Java](https://github.com/GemaRJ/JAVA) · [Python](https://github.com/GemaRJ/Python) · [C#](https://github.com/GemaRJ/Fundamentos-de-Programacion-Csharp)
+* 🔹 [React](https://github.com/GemaRJ/React) · [Angular](https://github.com/GemaRJ/Angular) · [Vue](https://github.com/GemaRJ/Vue) · [JavaScript](https://github.com/GemaRJ/JavaScript)
+* 🔹 [PHP](https://github.com/GemaRJ/PHP) · [Lenguaje de Marcas](https://github.com/GemaRJ/Lenguaje-de-Marcas)
 
 ---
 
-## 📸 Galería del Proyecto
-
-**[Ver capturas del diseño responsivo](https://github.com/GemaRJ/Diseno_Interfaces/tree/main/PROYECTO%20PERSONALES/Tienda_Joyas_Bootstrap/Im%C3%A1genes%20Demo%20Joyas)**
-
----
-
-### 🛍️ Angular Shop – SPA E-commerce  
-**Angular + TypeScript + API REST**
-
-Aplicación SPA completa que simula una tienda online, desarrollada con Angular siguiendo arquitectura moderna basada en componentes y servicios.
-
-🌐 **Demo en producción**  
-👉 https://angular-one-tau-51.vercel.app/productos  
-
-📂 **Repositorio**  
-👉 https://github.com/GemaRJ/Angular/tree/main/tienda  
-
----
-
-### 🚀 Funcionalidades principales
-
-- catálogo de productos dinámico desde API externa  
-- filtros en tiempo real (categoría, marca, precio)  
-- detalle de producto desplegable  
-- carrito de compra con estado compartido  
-- cálculo automático de totales  
-- formulario de contacto con validación  
-- historial persistente mediante localStorage  
-- navegación SPA sin recargas  
-- diseño responsive  
-
----
-
-### 🧠 Conceptos aplicados
-
-- arquitectura basada en componentes  
-- servicios para gestión de estado  
-- comunicación entre componentes  
-- consumo de APIs REST  
-- formularios y validación  
-- persistencia en cliente  
-- despliegue en producción con Vercel  
-
----
-
-💡 Este proyecto representa la transición de ejercicios académicos a una aplicación frontend completa, simulando un entorno real de desarrollo.
-
----
-
-### 🛒 Tienda Online con Carrito  
-**JavaScript + API**
-
-Aplicación con:
-
-- lógica de carrito  
-- consumo de API  
-- manipulación dinámica del DOM  
-
-🔗 https://github.com/GemaRJ/JavaScript/tree/main/PROYECTOS%20PERSONALES/Tienda_productos_carrito
-
----
-
-### 🎮 Mini Juegos en JavaScript
-
-Incluye:
-
-- Tres en raya  
-- Trivial  
-- Veintiuna  
-- Juegos educativos  
-
-🔗 https://github.com/GemaRJ/JavaScript/tree/main/PROYECTOS%20PERSONALES/Minijuegos
-
----
-
-### ☕ Sistema Cafetería / Inventario  
-**Python – Programación Orientada a Objetos**
-
-Gestión de productos aplicando:
-
-- clases  
-- persistencia en ficheros  
-- control estructurado  
-
-🔗 https://github.com/GemaRJ/Python/tree/main/PROYECTOS%20PERSONALES/Cafeter%C3%ADa
-
----
-
-### 🎲 Biblioteca, Bingo y Carrera de Coches  
-**Java**
-
-Aplicación de conceptos:
-
-- programación orientada a objetos  
-- excepciones  
-- manejo de ficheros  
-
-🔗 https://github.com/GemaRJ/JAVA/tree/main/Proyecto%20Personales
-
----
-
-### 🧮 Gestor de Tareas y Proyectos  
-**C# / .NET**
-
-Aplicación de gestión basada en:
-
-- programación orientada a objetos  
-- control estructurado  
-- lógica de gestión de proyectos  
-
-🔗 https://github.com/GemaRJ/Fundamentos-de-Programacion-Csharp/tree/main/Proyectos%20Personales/Gestor%20de%20Tareas
-
----
-
-### 🛠️ Pila tecnológica
-
-***🏗️ Arquitectura y APIs***
-
-- Aplicación de arquitectura MVC en proyectos web.
-- Desarrollo de funcionalidades CRUD.
-- Diseño e implementación de APIs REST.
-- Desarrollo backend con Django REST Framework.
-- Consumo e integración de APIs externas.
-- Separación entre frontend, backend y capa de datos.
-- Gestión de formularios, validaciones y lógica de negocio.
-- Autenticación, permisos y protección de rutas/endpoints.
-- Trabajo con datos estructurados en formato JSON.
-- Uso de transacciones para operaciones críticas.
-
-***💻 Lenguajes de programación***
-
-Frontend & Scripting: JavaScript (ES6+), TypeScript.
-
-Backend: Python, PHP.
-
-Conocimientos adicionales: Java, C#.
-
-En aprendizaje: COBOL (retos e insignias prácticas en IBM Z Xplore).
-
-***🚀 Frameworks y Entornos***
-
-Frontend: React, Angular, Vue, Next.js.
-
-Backend: Django, Django REST Framework, Node.js, Express.
-
-CMS & e-commerce: WordPress, WooCommerce, Shopify, Liquid.
-
-Estilos: HTML5, CSS3, Bootstrap, Tailwind, diseño responsive.
-
-## 📊 Bases de Datos y Herramientas
-
-- Bases de datos: MySQL, SQLite, Supabase.
-- Herramientas de gestión: phpMyAdmin, DBeaver.
-- Control de versiones y despliegue: Git, GitHub, Vercel.
-- Análisis y visualización de datos: Power BI, Looker Studio.
-
----
-
-## 📂 Repositorios por tecnología
-
-🔹 Despliegues Vercel  
-https://github.com/GemaRJ/Despliegues-VERCEL
-
-🔹 Lenguaje de Marcas  
-https://github.com/GemaRJ/Lenguaje-de-Marcas
-
-🔹 Fundamentos de Programación C#  
-https://github.com/GemaRJ/Fundamentos-de-Programacion-Csharp
-
-🔹 JAVA  
-https://github.com/GemaRJ/JAVA
-
-🔹 JavaScript  
-https://github.com/GemaRJ/JavaScript
-
-🔹 Angular  
-https://github.com/GemaRJ/Angular
-
-🔹 React  
-https://github.com/GemaRJ/React
-
-🔹 Vue  
-https://github.com/GemaRJ/Vue
-
-🔹 PHP  
-https://github.com/GemaRJ/PHP
-
-🔹 Python  
-https://github.com/GemaRJ/Python
-
-🔹 Portafolio Full-Stack  
-https://github.com/GemaRJ/Portafolio-Proyectos-Fullstack
-
-🔹 Organizador Universitario con IA  
-https://github.com/GemaRJ/Universidad_organizador
-
----
-
-## 📜 Certificaciones académicas
-
-🎖️ ***Agile y Scrum — Avanzado***
-
-🎖️ ***Inteligencia Artificial — Intermedio***
-
-🎖️ ***Gestión de Portafolio de Proyectos — Avanzado***
-
-🎖️ ***Power BI — Santander Open Academy***
-
-🎖️ ***Desarrollo con IA: Programa con Agentes — BIG School***
-
-🎖️ ***N8N desde cero: automatización de flujos y agentes de IA***
-
-🎖️ ***Inteligencia de negocios con Excel Power BI - Pivot, Map, Query***
-
-Certificaciones obtenidas dentro de mi formación académica.
-
-🔗 Todas pueden consultarse en LinkedIn.
+## 📜 Certificaciones académicas y complementarias
+
+* 🎖️ **Agile y Scrum — Avanzado** · Universidad Europea de Madrid
+* 🎖️ **Inteligencia Artificial — Intermedio** · Universidad Europea de Madrid
+* 🎖️ **Gestión de Portafolio de Proyectos — Avanzado** · Universidad Europea de Madrid
+* 🎖️ **Desarrollo con IA: Programa con Agentes** · BIG School
+* 🎖️ **n8n desde cero: automatización de flujos y agentes de IA** · Intelcia
+* 🎖️ **Power BI** · Santander Open Academy
+* 🎖️ **Business Intelligence con Excel y Power BI (Power Pivot, Power Map, Power Query)**
+
+*(Certificaciones que he obtenido dentro de mi formación académica y complementaria; todas verificables en mi perfil de LinkedIn)*
 
 ---
 
 ## 📬 Contacto
 
-📧 ***[gema.rj87@gmail.com](mailto:gema.rj87@gmail.com)***
-
-💼 LinkedIn  
-https://www.linkedin.com/in/gema-rj/
-
-🐙 GitHub  
-https://github.com/GemaRJ
-
----
-
-✨ Este perfil refleja mi evolución técnica, **mi experiencia profesional en entornos críticos y mi transición hacia un perfil Full Stack Junior con visión práctica, funcional y orientada a negocio**.
-
-Actualmente sigo construyendo proyectos propios para reforzar mi perfil técnico, especialmente en **backend, APIs REST, datos e inteligencia artificial aplicada**, mientras avanzo en **COBOL** para seguir vinculada a entornos empresariales y bancarios.
-```[cite: 1, 2, 3, 4, 5]
-
-¿Te convence así cómo queda el orden y el tono del objetivo?
+* 📧 **Email:** [gema.rj87@gmail.com](mailto:gema.rj87@gmail.com)
+* 💼 **LinkedIn:** [linkedin.com/in/gema-rj](https://www.linkedin.com/in/gema-rj/)
+* 🌐 **Portafolio web:** [gema-rj.vercel.app](https://gema-rj.vercel.app/)
